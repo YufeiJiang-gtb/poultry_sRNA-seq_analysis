@@ -1,0 +1,7 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	1_S9_L003_R1_001	/home/s502025300013/LD/poultry_sRNA-seq_analysis/01_fastqc_reports/1_S9_L003_R1_001_fastqc.zip
+FastQC	all_sections	1_S9_L003_R2_001	/home/s502025300013/LD/poultry_sRNA-seq_analysis/01_fastqc_reports/1_S9_L003_R2_001_fastqc.zip
+FastQC	all_sections	2_S3_L004_R1_001	/home/s502025300013/LD/poultry_sRNA-seq_analysis/01_fastqc_reports/2_S3_L004_R1_001_fastqc.zip
+FastQC	all_sections	2_S3_L004_R2_001	/home/s502025300013/LD/poultry_sRNA-seq_analysis/01_fastqc_reports/2_S3_L004_R2_001_fastqc.zip
+FastQC	all_sections	4_S4_L004_R1_001	/home/s502025300013/LD/poultry_sRNA-seq_analysis/01_fastqc_reports/4_S4_L004_R1_001_fastqc.zip
+FastQC	all_sections	4_S4_L004_R2_001	/home/s502025300013/LD/poultry_sRNA-seq_analysis/01_fastqc_reports/4_S4_L004_R2_001_fastqc.zip
