@@ -1,0 +1,3 @@
+Sample	Trim Galore	FastQC
+FastQC		0.13.0
+Trim Galore	2.7.0	

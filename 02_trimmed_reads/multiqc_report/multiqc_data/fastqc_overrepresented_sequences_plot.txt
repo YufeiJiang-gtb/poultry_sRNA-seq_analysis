@@ -1,0 +1,7 @@
+Sample	Top overrepresented sequence	Sum of remaining overrepresented sequences
+1_S9_L003_R1_001_val_1	4.48	50.53
+1_S9_L003_R2_001_val_2	4.48	49.78
+2_S3_L004_R1_001_val_1	12.23	15.059999999999999
+2_S3_L004_R2_001_val_2	12.28	14.99
+4_S4_L004_R1_001_val_1	4.49	54.309999999999995
+4_S4_L004_R2_001_val_2	4.49	54.019999999999996

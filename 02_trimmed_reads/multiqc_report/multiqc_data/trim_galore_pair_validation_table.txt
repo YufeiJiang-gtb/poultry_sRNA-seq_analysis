@@ -1,0 +1,4 @@
+Sample	Pairs analysed	Pairs removed	Pairs removed (N content)	Pairs removed (too long)	R1 unpaired	R2 unpaired
+1_S9_L003	29.907279	13.562052	0.0	1.154709	0.0	0.0
+2_S3_L004	20.707679	9.752749999999999	0.0	1.3621029999999998	0.0	0.0
+4_S4_L004	14.275507	7.012822	0.0	0.429624	0.0	0.0

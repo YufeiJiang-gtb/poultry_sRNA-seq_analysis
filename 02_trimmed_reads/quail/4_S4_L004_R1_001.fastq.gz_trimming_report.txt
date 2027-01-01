@@ -1,0 +1,170 @@
+SUMMARISING RUN PARAMETERS
+=========================
+Input filename: 4_S4_L004_R1_001.fastq.gz
+Trimming mode: paired-end
+Trim Galore version: 2.7.0
+Quality Phred score cutoff: 0
+Quality encoding type selected: ASCII+33
+Adapter sequence: 'AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC' (user-specified or auto-detected)
+Optional adapter 2 sequence (Read 2): 'GATCGTCGGACTGTAGAACTCTGAACGTGTAGATCTCGGTGGTCGCCGTATCATT'
+Maximum trimming error rate: 0.1
+Minimum required adapter overlap (stringency): 34 bp
+Minimum required sequence length for both reads before a sequence pair gets removed: 15 bp
+Poly-G trimming enabled: removing poly-G tails from 3' end of both R1 and R2 (2-colour sequencer artifact)
+Output file will be GZIP compressed
+
+
+Trim Galore 2.7.0 — adapter trimming built in
+This is cutadapt 4.0 (compatible; for MultiQC backwards compatibility)
+Command line parameters: -j 1 -e 0.1 -q 0 -O 34 -a AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC 4_S4_L004_R1_001.fastq.gz
+Processing reads on 1 core in single-end mode ...
+
+=== Summary ===
+
+Total reads processed:           14,275,507
+Reads with adapters:             13,975,317 (97.9%)
+Reads written (passing filters): 14,275,507 (100.0%)
+
+Total basepairs processed:   2,141,326,050 bp
+Quality-trimmed:                        0 bp (0.0%)
+Total written (filtered):     264,129,190 bp (12.3%)
+
+=== Adapter 1 ===
+
+Sequence: AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC; Type: regular 3'; Length: 34; Trimmed: 13975317 times.
+
+No. of allowed errors:
+1-9 bp: 0; 10-19 bp: 1; 20-29 bp: 2; 30-34 bp: 3
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+31	324	0.0	3	324
+32	491	0.0	3	491
+33	363	0.0	3	363
+34	575	0.0	3	575
+35	647	0.0	3	647
+36	366	0.0	3	366
+37	630	0.0	3	630
+38	593	0.0	3	593
+39	567	0.0	3	567
+40	1051	0.0	3	1051
+41	815	0.0	3	815
+42	483	0.0	3	483
+43	739	0.0	3	739
+44	550	0.0	3	550
+45	549	0.0	3	549
+46	886	0.0	3	886
+47	1137	0.0	3	1137
+48	650	0.0	3	650
+49	816	0.0	3	816
+50	365	0.0	3	365
+51	895	0.0	3	895
+52	638	0.0	3	638
+53	652	0.0	3	652
+54	670	0.0	3	670
+55	554	0.0	3	554
+56	904	0.0	3	904
+57	1125	0.0	3	1125
+58	1667	0.0	3	1667
+59	1172	0.0	3	1172
+60	429	0.0	3	429
+61	1159	0.0	3	1159
+62	881	0.0	3	881
+63	1513	0.0	3	1513
+64	1109	0.0	3	1109
+65	1646	0.0	3	1646
+66	2746	0.0	3	2746
+67	5412	0.0	3	5412
+68	2300	0.0	3	2300
+69	1534	0.0	3	1534
+70	1532	0.0	3	1532
+71	1403	0.0	3	1403
+72	2223	0.0	3	2223
+73	32167	0.0	3	32167
+74	10000	0.0	3	10000
+75	4154	0.0	3	4154
+76	1996	0.0	3	1996
+77	2105	0.0	3	2105
+78	2516	0.0	3	2516
+79	1989	0.0	3	1989
+80	2488	0.0	3	2488
+81	2434	0.0	3	2434
+82	2662	0.0	3	2662
+83	2335	0.0	3	2335
+84	3328	0.0	3	3328
+85	2878	0.0	3	2878
+86	4235	0.0	3	4235
+87	2929	0.0	3	2929
+88	7105	0.0	3	7105
+89	3685	0.0	3	3685
+90	3762	0.0	3	3762
+91	3378	0.0	3	3378
+92	4767	0.0	3	4767
+93	4711	0.0	3	4711
+94	4461	0.0	3	4461
+95	5596	0.0	3	5596
+96	5324	0.0	3	5324
+97	6747	0.0	3	6747
+98	6638	0.0	3	6638
+99	6337	0.0	3	6337
+100	9008	0.0	3	9008
+101	9775	0.0	3	9775
+102	10589	0.0	3	10589
+103	10468	0.0	3	10468
+104	14615	0.0	3	14615
+105	14866	0.0	3	14866
+106	16826	0.0	3	16826
+107	19479	0.0	3	19479
+108	46199	0.0	3	46199
+109	31743	0.0	3	31743
+110	30863	0.0	3	30863
+111	43493	0.0	3	43493
+112	38887	0.0	3	38887
+113	34893	0.0	3	34893
+114	39407	0.0	3	39407
+115	124726	0.0	3	124726
+116	174935	0.0	3	174935
+117	95958	0.0	3	95958
+118	265273	0.0	3	265273
+119	264158	0.0	3	264158
+120	304628	0.0	3	304628
+121	600630	0.0	3	600630
+122	533254	0.0	3	533254
+123	375075	0.0	3	375075
+124	258401	0.0	3	258401
+125	199350	0.0	3	199350
+126	144150	0.0	3	144150
+127	226327	0.0	3	226327
+128	436556	0.0	3	436556
+129	297086	0.0	3	297086
+130	380648	0.0	3	380648
+131	397549	0.0	3	397549
+132	372593	0.0	3	372593
+133	748840	0.0	3	748840
+134	418125	0.0	3	418125
+135	484951	0.0	3	484951
+136	425144	0.0	3	425144
+137	461562	0.0	3	461562
+138	462838	0.0	3	462838
+139	271542	0.0	3	271542
+140	158443	0.0	3	158443
+141	104068	0.0	3	104068
+142	67250	0.0	3	67250
+143	45916	0.0	3	45916
+144	15007	0.0	3	15007
+145	2061	0.0	3	2061
+146	1166	0.0	3	1166
+147	331	0.0	3	331
+148	547	0.0	3	547
+149	4886	0.0	3	4886
+150	4294744	0.0	3	4294744
+
+
+RUN STATISTICS FOR INPUT FILE: 4_S4_L004_R1_001.fastq.gz
+=============================================
+14275507 sequences processed in total
+Sequences removed because they became shorter than the length cutoff of 15 bp:	6583198 (46.1%)
+Sequences removed because they were longer than the upper length cutoff:	429624 (3.0%)
+Sequences removed because of too many N bases:	0 (0.0%)
+Reads with poly-G/C trimmed:	641160 (4.5%); 14,022,515 bp removed
+
